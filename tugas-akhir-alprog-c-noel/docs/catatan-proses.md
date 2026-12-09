@@ -1,5 +1,5 @@
 Entri 1: Tahap 1 (Usulan Masalah)
-Tanggal/tahap: Usulan masalah
+6 Desember 2026: Usulan masalah
 
 Pekerjaan: Memilih masalah sampah yang berserakan di lingkungan UPI Purwakarta sebagai dasar pembuatan program. Menentukan data yang perlu dicatat, yaitu lokasi tempat sampah, kategori sampah, kapasitas maksimal, dan volume sampah saat ini.
 
@@ -7,7 +7,7 @@ Kendala/keputusan: Menentukan batas persentase kapasitas untuk mengetahui kondis
 
 Perubahan: Usulan masalah dikembangkan menjadi Sistem Monitoring Kategori dan Volume Sampah. Program dirancang untuk membantu memantau kondisi tempat sampah berdasarkan lokasi, kategori, kapasitas, dan volume sampah. Program juga dirancang agar dapat menampilkan status tempat sampah sehingga memudahkan petugas mengetahui tempat sampah yang perlu segera diangkut.
 Entri 2: Tahap 2 (Rancangan dan Progres)
-Tanggal/tahap: Rancangan dan progres
+7 Desember 2026: Rancangan dan progres
 
 Pekerjaan: Merancang struktur data menggunakan struct Sampah, menentukan fungsi-fungsi yang dibutuhkan, menyusun pseudocode, dan mulai menulis kode program menggunakan bahasa C. Program dirancang dengan beberapa fitur, yaitu menambah data tempat sampah, menampilkan data, memperbarui volume, mencari berdasarkan kategori, dan membuat laporan.
 
@@ -27,7 +27,7 @@ bersihkanBuffer(); // Membersihkan sisa input
 
 Perubahan: Program mulai dikembangkan dengan menu utama yang memudahkan pengguna memilih fitur. Data tempat sampah disimpan dalam array berukuran maksimal 50 data. Program juga dilengkapi dengan fungsi untuk menghitung persentase kapasitas dan menampilkan status tempat sampah berdasarkan volume sampah yang tercatat.
 Entri 3: Tahap 3 (Hasil Akhir)
-Tanggal/tahap: Hasil akhir
+8 desember 2026: Hasil akhir
 
 Pekerjaan: Melakukan pengujian program menggunakan 12 skenario pengujian dan menyusun dokumentasi. Pengujian dilakukan untuk memastikan setiap fitur berjalan sesuai fungsinya, mulai dari menambahkan data, menampilkan data, memperbarui volume, mencari kategori, hingga menampilkan laporan.
 
