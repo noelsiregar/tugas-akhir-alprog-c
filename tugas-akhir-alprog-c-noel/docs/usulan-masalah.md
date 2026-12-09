@@ -1,0 +1,1 @@
+Belum optimalnya pengelolaan sampah di lingkungan UPI Kampus Purwakarta, ditandai dengan banyaknya sampah berserakan dan belum ada sistem yang memantau kategori dan volume sampah secara berkala.
